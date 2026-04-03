@@ -8,7 +8,7 @@
 - 🔭 Atualmente, estou cursando a graduação em Engenharia de Computação no IFSP - Birigui 🚀**
 - 🎓 Sou técnico em Informática pelo Colégio Técnico Industrial da Unesp - Bauru
 - 📚 Idealizador e desenvolver do Projeto de TCC Codra, implementado no CTI em 2026
-- 🌱 Aprendendo diversas linguagens, por exemplo: Ruby on Rails, React JS, Java, PHP, C#, C++... 
+- 🌱 Aprendendo diversas linguagens, por exemplo: Ruby on Rails, React JS, Node JS, Java, PHP, C#, C++... 
 
 <!--
 **luna-noronha/Luna-Noronha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
