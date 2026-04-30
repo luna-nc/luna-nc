@@ -5,9 +5,9 @@
 ---
 
 ### 💡 Sobre mim 💡
-- 🔭 Atualmente, estou cursando a graduação em Engenharia de Computação no IFSP - Birigui 🚀**
-- 🎓 Sou técnico em Informática pelo Colégio Técnico Industrial da Unesp - Bauru
-- 📚 Idealizador e desenvolver do Projeto de TCC Codra, implementado no CTI em 2026
+- 🔭 Atualmente, estou cursando a graduação em **Engenharia de Computação** no IFSP - Birigui 🚀
+- 🎓 Sou **técnico em Informática** pelo Colégio Técnico Industrial (CTI) da Unesp - Bauru
+- 📚 Idealizador e desenvolver do **Projeto de TCC Codra**, foi implementado no CTI em 2026/27
 - 🌱 Aprendendo diversas linguagens e complementando conhecimentos, por exemplo: Ruby on Rails, React JS, Node JS, Java, PHP, C#, C++... 
 
 <!--
