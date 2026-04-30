@@ -2,7 +2,6 @@
   <img src="perfil_github.gif" alt="Profile Gif" width="2100rem" height="300px"/>
 </p>
 <h1 align="center">Olá! 👋 seja bem vindo(a)</h1>
----
 
 ### 💡 Sobre mim 💡
 - 🔭 Atualmente, estou cursando a graduação em **Engenharia de Computação** no IFSP - Birigui 🚀
